@@ -256,6 +256,43 @@ ring 11.5mm@10m 10
 textcolor black
 end
 
+macro DSB-4-25m
+ringcolor $target_ring
+innercolor $target_inner
+textcolor $target_text
+crosshaircolor $target_crosshair
+ring 500mm@25m 1@mm
+ring 450mm@25m 2
+ring 400mm@25m 3
+ring 350mm@25m 4
+ring 300mm@25m 5
+ring 250mm@25m 6
+ringcolor $bullseye_ring
+innercolor $bullseye_inner
+textcolor $bullseye_text
+crosshaircolor $bullseye_crosshair
+ring 200mm@25m 7
+ring 150mm@25m 8
+ring 100mm@25m 9
+ring 50mm@25m 10
+textcolor black
+end
+
+macro DSB-8-25m
+ringcolor $bullseye_ring
+innercolor $bullseye_inner
+textcolor $bullseye_text
+crosshaircolor $target_crosshair
+ring 500mm@25m 5@mm
+ring 420mm@25m 6
+ring 340mm@25m 7
+ring 260mm@25m 8
+crosshaircolor $bullseye_crosshair
+ring 180mm@25m 9
+ring 100mm@25m 10
+textcolor black
+end
+
 macro B-40
 use ISSF-10m
 end
@@ -452,6 +489,23 @@ center 4cm 0cm
 use ISSF-10m
 center 4cm 4cm
 text Rapid Fire
+end
+
+macro DSB-2.40@5m
+targetcaliber? .22in
+center 0cm 0cm
+rect 17cm 17cm
+center 0cm -8cm
+distance? 5m
+text DSB Sportpistole @ %distance%
+center -4cm 0cm
+use DSB-4-25m
+center -4cm 4cm
+text Präzision
+center 4cm 0cm
+use DSB-8-25m
+center 4cm 4cm
+text Duell
 end
 
 macro PrecisionPistol@10m
